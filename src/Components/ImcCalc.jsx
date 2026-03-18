@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./ImcCalc.css";
-import Button from './button';
+import Button from './Button';
 
 
 
